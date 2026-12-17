@@ -70,6 +70,8 @@ overrides:
   # the one workshop-backend pins. The agent loop and the backend's model handles must share one
   # pi-ai (its model registry and types), so the agent core gets the backend's.
   '@earendil-works/pi-agent-core>@earendil-works/pi-ai': 1.5.0
+  # cross-spawn < 7.1.0: command injection on Windows (Dependabot #84, critical).
+  'cross-spawn@<7.1.0': ^7.1.2
 
 peerDependencyRules:
   allowedVersions:
